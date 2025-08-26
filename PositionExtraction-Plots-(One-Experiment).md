@@ -66,3 +66,4 @@ Track real length: 100cm
 100/431.7 = 0.2317
 Conversion ratio: 0.2317 cm/pixel
 
+### Issue: A very detailed polygon is difficult to replicate and might not be a true representation of the track.
