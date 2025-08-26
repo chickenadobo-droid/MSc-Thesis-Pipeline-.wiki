@@ -57,7 +57,14 @@ Here is the x and y pixel position split by sleepbox or track
 
 <img width="1625" height="865" alt="image" src="https://github.com/user-attachments/assets/8d9a9096-b22e-4a3d-9cd5-583336f226c7" />
 
-Finally: Pixel to cm conversion 
-Track centerline length: 431.7 pixels
+# Finally: Pixel to cm conversion:
+
+The Pixel to cm conversion factor is derived from calculating the linear track distance in pixels (defined by user input again), divided by the actual track length in cm (100cm) by the pixel length
+
+<img width="1057" height="856" alt="image" src="https://github.com/user-attachments/assets/b44dffdc-b53e-4d5a-9e8e-45ace4ef1ec7" />
+
+Track centreline length: 431.7 pixels
+Track real length: 100cm 
+100/431.7 = 0.2317
 Conversion ratio: 0.2317 cm/pixel
 
