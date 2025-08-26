@@ -45,8 +45,7 @@ This is with the added inner perimeter of the track:
 
 **Cleaned Position Data with User-Defined Track and Sleepbox Spatial Masks:**
 
-<img width="741" height="580" alt="image" src="https://github.com/user-attachments/assets/58f67e5c-36ad-4614-b8a4-29d4438444a8" />
-
+<img width="1026" height="843" alt="image" src="https://github.com/user-attachments/assets/2bb72b98-5fe5-42c9-8830-242f9d9f2624" />
 
 4. Remove big jumps in data
 
@@ -54,8 +53,11 @@ Here is the x pixel speed before removing big jumps:
 
 <img width="1643" height="825" alt="image" src="https://github.com/user-attachments/assets/dae8f578-0b19-44e4-a9a1-e1b684816624" />
 
-X and Y position over time (Red is in the defined track and sleepbox, blue is everything else >5 SDs from median position e.g., injection, mouse being handled etc):
+Here is the x and y pixel position split by sleepbox or track 
 
-<img width="1646" height="868" alt="image" src="https://github.com/user-attachments/assets/53938871-b54c-4809-b141-322a2a12e998" />
+<img width="1625" height="865" alt="image" src="https://github.com/user-attachments/assets/8d9a9096-b22e-4a3d-9cd5-583336f226c7" />
 
+Finally: Pixel to cm conversion 
+Track centerline length: 431.7 pixels
+Conversion ratio: 0.2317 cm/pixel
 
