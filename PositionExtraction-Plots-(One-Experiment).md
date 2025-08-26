@@ -48,3 +48,6 @@ This is with the added inner perimeter of the track:
 <img width="741" height="580" alt="image" src="https://github.com/user-attachments/assets/58f67e5c-36ad-4614-b8a4-29d4438444a8" />
 
 
+4. Remove big jumps in data
+
+<img width="1712" height="869" alt="image" src="https://github.com/user-attachments/assets/f3526f89-a5c4-44c5-80ad-ae1700f82fa6" />
