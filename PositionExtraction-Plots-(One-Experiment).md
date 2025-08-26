@@ -40,6 +40,7 @@ This plot is a simple inpolygon call on the outer perimeter (red), as well as th
 <img width="541" height="413" alt="image" src="https://github.com/user-attachments/assets/7ff55530-710b-49e0-bd29-3d981f2ee8eb" />
 
 This is with the added inner perimeter of the track:
+
 <img width="526" height="412" alt="image" src="https://github.com/user-attachments/assets/c8a8c747-ee3a-4e45-9f4a-f5ef039fe7ba" />
 
 **Cleaned Position Data with User-Defined Track and Sleepbox Spatial Masks:**
