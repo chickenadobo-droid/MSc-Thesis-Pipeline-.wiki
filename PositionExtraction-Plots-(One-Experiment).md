@@ -50,4 +50,6 @@ This is with the added inner perimeter of the track:
 
 4. Remove big jumps in data
 
-<img width="1712" height="869" alt="image" src="https://github.com/user-attachments/assets/f3526f89-a5c4-44c5-80ad-ae1700f82fa6" />
+Here is the x pixel speed before removing big jumps:
+
+<img width="1643" height="825" alt="image" src="https://github.com/user-attachments/assets/dae8f578-0b19-44e4-a9a1-e1b684816624" />
