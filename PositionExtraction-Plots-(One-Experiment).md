@@ -53,3 +53,9 @@ This is with the added inner perimeter of the track:
 Here is the x pixel speed before removing big jumps:
 
 <img width="1643" height="825" alt="image" src="https://github.com/user-attachments/assets/dae8f578-0b19-44e4-a9a1-e1b684816624" />
+
+X and Y position over time (Red is in the defined track and sleepbox, blue is everything else e.g., injection, mouse being handled etc):
+
+<img width="1646" height="868" alt="image" src="https://github.com/user-attachments/assets/53938871-b54c-4809-b141-322a2a12e998" />
+
+
