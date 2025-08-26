@@ -17,4 +17,20 @@ ExtractFromTargets.m function allows you to choose your own LED (brightest / cen
 
 3. Defining track's 'U' shape and Sleepbox polygons to clean the data
 
+**User instructions: **
+
+Please enter the arena type for this session.
+Valid options are: "OpenField", "Sleepbox", "Track", "Mixed (Sleepbox + Track)"
+Enter Arena Type: Mixed (Sleepbox + Track)
+
+Click on the vertices of the polygon to define the area.
+For best results, select points in a clockwise order.
+Press Enter after the last point to finish.
+
+Is the sleepbox a circle or a polygon? (c/p): c
+Click at least 3 points on the circumference of the circle.
+Press Enter after the last point to finish.
+
+<img width="541" height="413" alt="image" src="https://github.com/user-attachments/assets/7ff55530-710b-49e0-bd29-3d981f2ee8eb" />
+
 
