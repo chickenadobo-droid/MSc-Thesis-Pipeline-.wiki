@@ -49,8 +49,6 @@ This is with the added inner perimeter of the track:
 
 4. Plot x and y pixel position over time  
 
-<img width="1643" height="825" alt="image" src="https://github.com/user-attachments/assets/dae8f578-0b19-44e4-a9a1-e1b684816624" />
-
 Here is the x and y pixel position split by sleepbox (red) and track (blue). Interpolation has made NaNs join together points when animal was not on track or not in sleepbox, so no missing data.
 
 <img width="1610" height="890" alt="image" src="https://github.com/user-attachments/assets/df4de5c6-ef57-4bf1-8ea1-c91b2f21edbb" />
