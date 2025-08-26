@@ -21,19 +21,30 @@ This bit defines track's 'U' shape and Sleepbox polygons to clean the data
 
 **User instructions: **
 
-Please enter the arena type for this session.
-Valid options are: "OpenField", "Sleepbox", "Track", "Mixed (Sleepbox + Track)"
-Enter Arena Type: Mixed (Sleepbox + Track)
+_Please enter the arena type for this session._
+_Valid options are: "OpenField", "Sleepbox", "Track", "Mixed (Sleepbox + Track)"_
+_Enter Arena Type: Mixed (Sleepbox + Track)_
 
-Click on the vertices of the polygon to define the area.
-For best results, select points in a clockwise order.
-Press Enter after the last point to finish.
+_Click on the vertices of the polygon to define the area._
+_For best results, select points in a clockwise order._
+_Press Enter after the last point to finish._
 
-Is the sleepbox a circle or a polygon? (c/p): c
-Click at least 3 points on the circumference of the circle.
-Press Enter after the last point to finish.
+<img width="1018" height="854" alt="image" src="https://github.com/user-attachments/assets/ca710f11-56d2-4e9a-b9a2-bcdce5847dd6" />
 
-This plot is a simple inpolygon call on the outer perimeter (red), as well as the sleepbox circle (green)
+_Is the sleepbox a circle or a polygon? (c/p): c_
+_Click at least 3 points on the circumference of the circle._
+_Press Enter after the last point to finish._
+
+This plot is a simple inpolygon call on the outer perimeter (red), as well as the sleepbox circle (green):
+
 <img width="541" height="413" alt="image" src="https://github.com/user-attachments/assets/7ff55530-710b-49e0-bd29-3d981f2ee8eb" />
+
+This is with the added inner perimeter of the track:
+<img width="526" height="412" alt="image" src="https://github.com/user-attachments/assets/c8a8c747-ee3a-4e45-9f4a-f5ef039fe7ba" />
+
+**Cleaned Position Data with User-Defined Track and Sleepbox Spatial Masks:**
+
+<img width="761" height="583" alt="image" src="https://github.com/user-attachments/assets/7851aeef-8e68-4fb5-8fb6-aacc24cc753d" />
+
 
 
