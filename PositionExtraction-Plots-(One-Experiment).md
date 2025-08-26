@@ -53,9 +53,9 @@ Here is the x pixel speed before removing big jumps:
 
 <img width="1643" height="825" alt="image" src="https://github.com/user-attachments/assets/dae8f578-0b19-44e4-a9a1-e1b684816624" />
 
-Here is the x and y pixel position split by sleepbox or track 
+Here is the x and y pixel position split by sleepbox (red) and track (blue)
 
-<img width="1625" height="865" alt="image" src="https://github.com/user-attachments/assets/8d9a9096-b22e-4a3d-9cd5-583336f226c7" />
+<img width="1610" height="890" alt="image" src="https://github.com/user-attachments/assets/df4de5c6-ef57-4bf1-8ea1-c91b2f21edbb" />
 
 # Finally: Pixel to cm conversion:
 
