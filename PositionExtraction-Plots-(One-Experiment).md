@@ -45,7 +45,7 @@ This is with the added inner perimeter of the track:
 
 **Cleaned Position Data with User-Defined Track and Sleepbox Spatial Masks:**
 
-<img width="1026" height="843" alt="image" src="https://github.com/user-attachments/assets/2bb72b98-5fe5-42c9-8830-242f9d9f2624" />
+<img width="804" height="619" alt="image" src="https://github.com/user-attachments/assets/aaf8652f-42b6-4cb9-ba64-6592ee6dfa3f" />
 
 4. Remove big jumps in data
 
