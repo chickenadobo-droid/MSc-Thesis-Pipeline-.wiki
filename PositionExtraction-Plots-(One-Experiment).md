@@ -45,7 +45,6 @@ This is with the added inner perimeter of the track:
 
 **Cleaned Position Data with User-Defined Track and Sleepbox Spatial Masks:**
 
-<img width="761" height="583" alt="image" src="https://github.com/user-attachments/assets/7851aeef-8e68-4fb5-8fb6-aacc24cc753d" />
-
+<img width="741" height="580" alt="image" src="https://github.com/user-attachments/assets/58f67e5c-36ad-4614-b8a4-29d4438444a8" />
 
 
