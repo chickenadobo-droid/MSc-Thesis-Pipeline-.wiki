@@ -55,6 +55,11 @@ Here is the x and y pixel position split by sleepbox (red) and track (blue). Int
 
 <img width="1610" height="890" alt="image" src="https://github.com/user-attachments/assets/df4de5c6-ef57-4bf1-8ea1-c91b2f21edbb" />
 
+Time-Occupancy Plot:
+
+<img width="960" height="678" alt="image" src="https://github.com/user-attachments/assets/a6196fcf-498d-4c6d-b631-8d039ba2fd9c" />
+Darker shades of blue represent where the animal spent the most time on the track, dark red is the relative time the mouse spent in each part of the sleepbox. 
+
 # Finally: Pixel to cm conversion:
 
 The Pixel to cm conversion factor is derived from calculating the linear track distance in pixels (defined by user input again), divided by the actual track length in cm (100cm) by the pixel length
@@ -65,5 +70,3 @@ Track centreline length: 431.7 pixels
 Track real length: 100cm 
 100/431.7 = 0.2317
 Conversion ratio: 0.2317 cm/pixel
-
-### Issue: A very detailed polygon is difficult to replicate and might not be a true representation of the track.
