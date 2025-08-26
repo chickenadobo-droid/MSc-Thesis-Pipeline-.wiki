@@ -15,7 +15,9 @@ ExtractFromTargets.m function allows you to choose your own LED (brightest / cen
 
 # **Next step: Cleaning the Data**
 
-3. Defining track's 'U' shape and Sleepbox polygons to clean the data
+3. DrawTrackandSleepboxOneSession
+
+This bit defines track's 'U' shape and Sleepbox polygons to clean the data
 
 **User instructions: **
 
@@ -31,6 +33,7 @@ Is the sleepbox a circle or a polygon? (c/p): c
 Click at least 3 points on the circumference of the circle.
 Press Enter after the last point to finish.
 
+This plot is a simple inpolygon call on the outer perimeter (red), as well as the sleepbox circle (green)
 <img width="541" height="413" alt="image" src="https://github.com/user-attachments/assets/7ff55530-710b-49e0-bd29-3d981f2ee8eb" />
 
 
