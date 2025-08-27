@@ -48,5 +48,11 @@ _Saved: C:\Users\abbim\OneDrive - University College London\Documents\MSc\Resear
 
 <img width="731" height="598" alt="image" src="https://github.com/user-attachments/assets/f73d3ea4-9c4f-4070-a78d-a88b77161fc0" />
 
+## Plots for cm space
+
+<img width="1016" height="834" alt="image" src="https://github.com/user-attachments/assets/c09a434e-b06b-4a7c-8fa3-db2d115186a5" />
+
+<img width="766" height="612" alt="image" src="https://github.com/user-attachments/assets/83511c21-d06a-40dd-ab61-a5938e0c81e7" />
+
 
 Although the cleaning in the extraction code did an okay job of cleaning things up, the interpolation for long time gaps with NaNs has resulted in two positions far apart being connected by a line. This might skew speeds (make them very fast) so needs another step of cleaning. Some plots are fine whilst others are messier.
