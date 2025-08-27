@@ -38,6 +38,6 @@ _Saved: C:\Users\abbim\OneDrive - University College London\Documents\MSc\Resear
 
 ### Open Field
 
-<img width="1019" height="812" alt="image" src="https://github.com/user-attachments/assets/832f2517-f032-4676-84d4-0ea12f987e4f" />
+<img width="733" height="592" alt="image" src="https://github.com/user-attachments/assets/9c106922-0fe0-44a9-9754-6e83068cd57b" />
 
 Although the cleaning in the extraction code did an okay job of cleaning things up, the interpolation for long time gaps with NaNs has resulted in two positions far apart being connected by a line. This might skew speeds (make them very fast) so needs another step of cleaning.
