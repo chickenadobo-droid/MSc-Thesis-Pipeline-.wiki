@@ -14,3 +14,8 @@ _Valid options: "OpenField", "Sleepbox", "Track", "Mixed (Sleepbox + Track)"_
 _Enter Arena Type: Mixed (Sleepbox + Track)_
 _Excluded 14 velocity outliers (>200 cm/s) from z-score calc_
 _Saved: C:\Users\abbim\OneDrive - University College London\Documents\MSc\ResearchProject\MATLAB\TetrodeAnalysis\RawBehaviouralAnalysis\PositionExtraction\B5\mouseB5_CNO_091412_day1\position_extracted.mat_
+
+## Sleepbox Sessions
+
+<img width="1019" height="622" alt="image" src="https://github.com/user-attachments/assets/70a456ea-ccb7-4a6e-b650-5d6d0ce76145" />
+
