@@ -29,12 +29,12 @@ _Saved: C:\Users\abbim\OneDrive - University College London\Documents\MSc\Resear
 
 # Once Extracted, here are some representative plots of extracted positions (x_px vs y_px) for each Arena Type
 
-### Sleepbox
+### Sleepbox - Okay but needs some cleaning
 
 <img width="764" height="595" alt="image" src="https://github.com/user-attachments/assets/0662c12c-6b5f-4556-84cc-a9dfe5765b70" />
 
 
-### Track 
+### Track - some big errors
 
 <img width="751" height="604" alt="image" src="https://github.com/user-attachments/assets/4208945e-9af7-4902-b51d-22bee94db89c" />
 
@@ -42,8 +42,11 @@ _Saved: C:\Users\abbim\OneDrive - University College London\Documents\MSc\Resear
 <img width="742" height="605" alt="image" src="https://github.com/user-attachments/assets/659f8867-85c3-401b-b3f4-2ced757aa57f" />
 
 
-### Open Field
+### Open Field - Mostly okay
 
 <img width="733" height="592" alt="image" src="https://github.com/user-attachments/assets/9c106922-0fe0-44a9-9754-6e83068cd57b" />
+
+<img width="731" height="598" alt="image" src="https://github.com/user-attachments/assets/f73d3ea4-9c4f-4070-a78d-a88b77161fc0" />
+
 
 Although the cleaning in the extraction code did an okay job of cleaning things up, the interpolation for long time gaps with NaNs has resulted in two positions far apart being connected by a line. This might skew speeds (make them very fast) so needs another step of cleaning. Some plots are fine whilst others are messier.
