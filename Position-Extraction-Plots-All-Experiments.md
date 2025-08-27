@@ -57,8 +57,11 @@ _Saved: C:\Users\abbim\OneDrive - University College London\Documents\MSc\Resear
 
 Although the cleaning in the extraction code did an okay job of cleaning things up, the interpolation for long time gaps with NaNs has resulted in two positions far apart being connected by a line. This might skew speeds (make them very fast) so needs another step of cleaning. Some plots are fine whilst others are messier.
 
-# Adding mutually exclusive masks (can either be in sleepbox or in track, not both)
+# Cleaning the Position Data 
 
-A bit better but still lines are there, just inside the user defined track and sleepbox...
+## 1. Adding mutually exclusive masks (can either be in sleepbox or in track, not both)
 
 <img width="552" height="434" alt="image" src="https://github.com/user-attachments/assets/5d940445-98f4-4f88-8079-ce79916197f3" />
+
+The remaining long straight streaks are either inside-region “teleports” (big step jumps) and/or interpolation over long gaps
+
