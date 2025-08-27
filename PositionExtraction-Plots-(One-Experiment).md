@@ -47,7 +47,15 @@ This is with the added inner perimeter of the track:
 
 <img width="804" height="619" alt="image" src="https://github.com/user-attachments/assets/aaf8652f-42b6-4cb9-ba64-6592ee6dfa3f" />
 
-4. Plot x and y pixel position over time  
+4. Plot x(px) vs y(px) to check data is clean 
+
+<img width="789" height="631" alt="image" src="https://github.com/user-attachments/assets/ee93b578-89e2-4b5b-8981-61e29c8e4b31" />
+
+The long lines in the scatter plot are a clear indication of tracking errors, likely caused by dropouts in the light diode recording. The plotting function is connecting such consecutive points, even when there's a large, non-biological jump between them.
+
+Fix: filter out large jumps from position data before plotting or performing any further analyses by identifying points where the distance or velocity between consecutive samples exceeds a reasonable threshold.
+
+5. Plot x and y pixel position over time  
 
 Here is the x and y pixel position split by sleepbox (red) and track (blue). Interpolation has made NaNs join together points when animal was not on track or not in sleepbox, so no missing data.
 
