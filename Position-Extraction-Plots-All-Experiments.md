@@ -19,6 +19,9 @@ _Saved: C:\Users\abbim\OneDrive - University College London\Documents\MSc\Resear
 
 <img width="1019" height="622" alt="image" src="https://github.com/user-attachments/assets/70a456ea-ccb7-4a6e-b650-5d6d0ce76145" />
 
+<img width="761" height="615" alt="image" src="https://github.com/user-attachments/assets/6fef50cd-54da-4352-b7dc-ad2c8df7efe2" />
+
+
 ## Open Field Sessions (Mouse B7)
 
 <img width="814" height="624" alt="image" src="https://github.com/user-attachments/assets/a8813a24-f3fa-49db-9a40-d09bd3f0ceb8" />
@@ -40,4 +43,4 @@ _Saved: C:\Users\abbim\OneDrive - University College London\Documents\MSc\Resear
 
 <img width="733" height="592" alt="image" src="https://github.com/user-attachments/assets/9c106922-0fe0-44a9-9754-6e83068cd57b" />
 
-Although the cleaning in the extraction code did an okay job of cleaning things up, the interpolation for long time gaps with NaNs has resulted in two positions far apart being connected by a line. This might skew speeds (make them very fast) so needs another step of cleaning.
+Although the cleaning in the extraction code did an okay job of cleaning things up, the interpolation for long time gaps with NaNs has resulted in two positions far apart being connected by a line. This might skew speeds (make them very fast) so needs another step of cleaning. Some plots are fine whilst others are messier.
