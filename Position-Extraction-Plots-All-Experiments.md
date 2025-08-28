@@ -86,3 +86,6 @@ This function allows user inputs to select what timepoints mouse was on track, h
   _Track timestamps: 119407 points_
   _Sleepbox indices: 82075 points_
   _Sleepbox timestamps: 82075 points_
+
+.... And for sleepbox only sessions:
+<img width="795" height="627" alt="image" src="https://github.com/user-attachments/assets/7edea47f-4681-4d09-ba1c-4e26321a7aef" />
