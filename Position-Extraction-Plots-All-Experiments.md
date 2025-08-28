@@ -65,3 +65,10 @@ Although the cleaning in the extraction code did an okay job of cleaning things 
 
 The remaining long straight streaks are either inside-region “teleports” (big step jumps) and/or interpolation over long gaps
 
+## 2. Cropping track and sleepbox epochs in time 
+
+<img width="1581" height="855" alt="image" src="https://github.com/user-attachments/assets/0b10c19d-1b36-4740-921d-e4a88657d4a7" />
+
+<img width="1599" height="880" alt="image" src="https://github.com/user-attachments/assets/6384f057-d8f3-42a5-acc9-8fcdf70f65d7" />
+
+This session seems to have 3 track exposures and one sleepbox exposure. However, there are large spikes in either type in timepoints that are not relevant likely leading to those spikes we see in the x/y position plots.
