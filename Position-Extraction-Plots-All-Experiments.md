@@ -94,3 +94,8 @@ And Finally Open Field Sessions
 
 <img width="1625" height="866" alt="image" src="https://github.com/user-attachments/assets/b70721fa-a8fc-4042-aaff-0a5fe7e68daa" />
 
+# The exciting part... plotting x/y pixel position after temporal cropping!
+
+et voila - the position data is officially clean and ready to use in analyses 
+
+<img width="1152" height="828" alt="image" src="https://github.com/user-attachments/assets/14eb790b-e992-4c6e-8b94-5dffe1465ff0" />
