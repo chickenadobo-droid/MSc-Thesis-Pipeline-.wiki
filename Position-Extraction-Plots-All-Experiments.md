@@ -100,6 +100,8 @@ et voila - the position data is officially clean and ready to use in analyses :-
 
 ### Mixed (Sleepbox + Track)
 
+<img width="1577" height="853" alt="image" src="https://github.com/user-attachments/assets/fa96ac1d-13a8-4706-a2a2-52bb3f7a22c9" />
+
 <img width="777" height="489" alt="image" src="https://github.com/user-attachments/assets/4a02a103-ac0a-4375-a75c-6f2acdf5e168" />
 
 ### Sleepbox Only 
