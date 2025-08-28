@@ -75,6 +75,8 @@ This session seems to have 3 track exposures and one sleepbox exposure. However,
 
 ### Crop In Time Function
 
+<img width="1706" height="872" alt="image" src="https://github.com/user-attachments/assets/f854a7c5-e5fe-4038-b1f1-4240b9e85fdb" />
+
 <img width="1677" height="880" alt="image" src="https://github.com/user-attachments/assets/6bbc833e-ccb6-443e-a04c-cba0d748d3cd" />
 
 This function allows user inputs to select what timepoints mouse was on track, how many exposures, and when it was in sleepbox and how many exposures.
