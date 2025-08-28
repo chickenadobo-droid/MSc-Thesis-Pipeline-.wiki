@@ -89,3 +89,8 @@ This function allows user inputs to select what timepoints mouse was on track, h
 
 .... And for sleepbox only sessions:
 <img width="795" height="627" alt="image" src="https://github.com/user-attachments/assets/7edea47f-4681-4d09-ba1c-4e26321a7aef" />
+
+And Finally Open Field Sessions
+
+<img width="1625" height="866" alt="image" src="https://github.com/user-attachments/assets/b70721fa-a8fc-4042-aaff-0a5fe7e68daa" />
+
