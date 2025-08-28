@@ -71,7 +71,7 @@ The remaining long straight streaks are either inside-region “teleports” (bi
 
 <img width="1599" height="880" alt="image" src="https://github.com/user-attachments/assets/6384f057-d8f3-42a5-acc9-8fcdf70f65d7" />
 
-This session seems to have 3 track exposures and one sleepbox exposure. However, there are large spikes in either type in timepoints that are not relevant likely leading to those spikes we see in the x/y position plots.
+There are large spikes between either arena type in mixed sessions that are not relevant - likely leading to those spikes we saw earlier in the x/y position plots.
 
 ### Crop In Time Function
 
