@@ -72,3 +72,9 @@ The remaining long straight streaks are either inside-region “teleports” (bi
 <img width="1599" height="880" alt="image" src="https://github.com/user-attachments/assets/6384f057-d8f3-42a5-acc9-8fcdf70f65d7" />
 
 This session seems to have 3 track exposures and one sleepbox exposure. However, there are large spikes in either type in timepoints that are not relevant likely leading to those spikes we see in the x/y position plots.
+
+### Crop In Time Function
+
+<img width="1677" height="880" alt="image" src="https://github.com/user-attachments/assets/6bbc833e-ccb6-443e-a04c-cba0d748d3cd" />
+
+This function allows user inputs to select what timepoints mouse was on track, how many exposures, and when it was in sleepbox and how many exposures.
