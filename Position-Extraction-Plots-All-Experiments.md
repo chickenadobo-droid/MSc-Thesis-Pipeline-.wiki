@@ -98,4 +98,10 @@ And Finally Open Field Sessions
 
 et voila - the position data is officially clean and ready to use in analyses :-)
 
+### Mixed (Sleepbox + Track)
+
 <img width="777" height="489" alt="image" src="https://github.com/user-attachments/assets/4a02a103-ac0a-4375-a75c-6f2acdf5e168" />
+
+### Sleepbox Only 
+
+<img width="804" height="622" alt="image" src="https://github.com/user-attachments/assets/d4fcf3e5-2c5e-4c68-86e7-0f6ab9b58615" />
