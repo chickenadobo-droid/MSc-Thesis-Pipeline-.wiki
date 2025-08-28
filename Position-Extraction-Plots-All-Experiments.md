@@ -105,3 +105,8 @@ et voila - the position data is officially clean and ready to use in analyses :-
 ### Sleepbox Only 
 
 <img width="804" height="622" alt="image" src="https://github.com/user-attachments/assets/d4fcf3e5-2c5e-4c68-86e7-0f6ab9b58615" />
+
+### Open Field (also likely contains a sleepbox inside but unclear on exact location so kept as one spatial continuous dataset)
+
+<img width="1446" height="837" alt="image" src="https://github.com/user-attachments/assets/21b2c444-70a8-484c-8783-b395240e1011" />
+
