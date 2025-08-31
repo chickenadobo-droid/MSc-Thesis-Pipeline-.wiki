@@ -51,9 +51,12 @@ This is with the added inner perimeter of the track:
 
 <img width="789" height="631" alt="image" src="https://github.com/user-attachments/assets/ee93b578-89e2-4b5b-8981-61e29c8e4b31" />
 
-The long lines in the scatter plot are a clear indication of tracking errors, likely caused by dropouts in the light diode recording. The plotting function is connecting such consecutive points, even when there's a large, non-biological jump between them.
+<img width="351" height="838" alt="image" src="https://github.com/user-attachments/assets/b2d6c6b8-a834-45c9-b505-367da89cf94e" />
 
-Fix: filter out large jumps from position data before plotting or performing any further analyses by identifying points where the distance or velocity between consecutive samples exceeds a reasonable threshold.
+
+Although spatiotemporal masks reduced long lines in the scatter plot significantly, the remaining ones indicate presence of tracking errors, likely caused by dropouts in the light diode recordings.
+
+Fix: filter out large jumps from position data before plotting or performing any further analyses by identifying points where the distance between consecutive samples exceeds a reasonable threshold.
 
 5. Plot x and y pixel position over time  
 
