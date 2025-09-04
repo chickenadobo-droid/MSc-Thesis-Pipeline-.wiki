@@ -1,6 +1,6 @@
 # Position Extraction Pipeline
 
-## Here is a runthrough of the GUI spatial and temporal cropping tools used for the raw position processing pipeline, followed by the outputs.
+## Here is a runthrough of what the output looks like when processing raw positions
 
 ### Mixed Session (Sleepbox + Track)
 <img width="815" height="741" alt="image" src="https://github.com/user-attachments/assets/55891475-655a-4bdb-9cf4-b107f407fc90" />
